@@ -33,7 +33,9 @@ java {
     targetCompatibility = JavaVersion.VERSION_21
 }
 
-// ВАЖНО: Блок для правильной обработки миксинов
-mixin {
-    add sourceSets.main, "physicsbow.refmap.json"
+// Правильный синтаксис для Loom 1.10
+loom {
+    mixin {
+        defaultRefmapName = "physicsbow.refmap.json"
+    }
 }
